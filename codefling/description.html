@@ -1,0 +1,32 @@
+<p><strong>Death Feed Free</strong> adds AI-powered death commentary to your Rust server using <a href="https://huggingface.co/docs/inference-providers" rel="external nofollow">Hugging Face Inference Providers</a>. When a player dies, the plugin sends the death message to an AI model and broadcasts a short, witty comment in chat—no paid API required. It hooks into <strong>DeathNotes</strong> and optionally uses <strong>BetterChat</strong> for a polished chat experience.</p>
+
+<p><span style="font-size:18px;"><a href="https://github.com/Goo-/Death-Feed-Free" rel="external nofollow">Full Documentation (README)</a></span></p>
+
+<table style="border-spacing:50px;height:200px;width:900px;" width="856">
+	<tbody>
+		<tr>
+			<td style="vertical-align:top;padding-right:50px;width:80px;">
+				<p><span style="font-size:16px;"><span style="color:#3366ff;"><strong>Features</strong></span></span></p>
+				<p>Free AI commentary via Hugging Face<br>Configurable model &amp; provider (auto/groq/together/cerebras)<br>Custom system prompt (sports commentator, pirate, etc.)<br>Cooldown, max tokens, temperature<br>Optional sound on comment</p>
+			</td>
+			<td style="max-width:250px;vertical-align:top;padding-right:50px;width:80px;">
+				<p><span style="font-size:16px;"><span style="color:#3366ff;"><strong>Config</strong></span></span></p>
+				<p>Response prefix &amp; color (hex)<br>Bot name &amp; Steam ID<br>Chat channel (global/team)<br>Debug mode</p>
+			</td>
+			<td style="max-width:250px;vertical-align:top;padding-right:50px;width:80px;">
+				<p><span style="font-size:16px;"><span style="color:#3366ff;"><strong>Requirements</strong></span></span></p>
+				<p><strong>DeathNotes</strong> (required)<br>BetterChat (optional)<br>Hugging Face token (free)</p>
+			</td>
+			<td style="max-width:250px;vertical-align:top;width:80px;">
+				<p><span style="font-size:16px;"><span style="color:#3366ff;"><strong>Commands</strong></span></span></p>
+				<p><code>deathfeed.status</code> — status &amp; config<br><code>deathfeed.test</code> — test API (admin)</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+
+
+<p><strong>Quick setup:</strong> Install DeathNotes, add <code>DeathFeedFree.cs</code> to <code>oxide/plugins</code>, add your Hugging Face API token in <code>oxide/config/DeathFeedFree.json</code> (get one at <a href="https://hf.co/settings/tokens" rel="external nofollow">hf.co/settings/tokens</a> with &quot;Make calls to Inference Providers&quot;), then reload. Default model is <code>meta-llama/Llama-3.3-70B-Instruct</code> with provider <code>auto</code>; adjust the system prompt to change the commentator style.</p>
+
+<p><strong>Author:</strong> Goo_ · <strong>Version:</strong> 1.0.0</p>
