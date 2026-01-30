@@ -1,4 +1,4 @@
-# Death Feed Free
+# Death Feed Free v1.0.0
 
 Free AI-powered death commentary for Rust servers using Hugging Face Inference Providers.
 
